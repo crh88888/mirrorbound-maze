@@ -1,0 +1,35 @@
+/* MIRRORBOUND — the page is a dark room; the canvas is the mirror. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(1100px 620px at 22% 18%, #2b2118 0%, rgba(43,33,24,0) 60%),
+    radial-gradient(1100px 620px at 78% 82%, #141c38 0%, rgba(20,28,56,0) 60%),
+    #0b0a12;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #e8ddc8;
+}
+#stage { position: relative; padding: 18px; }
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 14px;
+  box-shadow:
+    0 30px 80px rgba(0,0,0,.65),
+    0 0 0 1px rgba(232,221,200,.14),
+    0 0 90px rgba(240,180,84,.07),
+    0 0 90px rgba(96,140,255,.07);
+  background: #10101c;
+}
+#fallback {
+  max-width: 1280px;
+  margin: 12px auto 0;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: .04em;
+  color: rgba(232,221,200,.55);
+}
